@@ -1,0 +1,12 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+	"permission": {
+    "edit": "ask",
+    "bash": "ask"
+  },
+	"lsp": true,
+  "autoupdate": false,
+  "server": {
+    "port": 4096
+  }
+}
